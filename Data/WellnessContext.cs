@@ -7,6 +7,6 @@ namespace WellnessHubAPI.Data
     {
         public WellnessContext(DbContextOptions<WellnessContext> options) : base(options) { }
 
-        public DbSet<MoodEntry> MoodEntries { get; set; }
+        public DbSet<MoodEntry> MoodEntries { get; set; } 
     }
 }
