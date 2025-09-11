@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WellnessHubAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+86e0d85cafc9368e93d8b5accc11013507e5990d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+31030316c8b4618ae4d60cc15d01a301fb80882f")]
 [assembly: System.Reflection.AssemblyProductAttribute("WellnessHubAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WellnessHubAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
