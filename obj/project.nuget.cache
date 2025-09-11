@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "y439Zgks6Q4=",
+  "success": true,
+  "projectFilePath": "H:\\Driver\\Progra\\Programas\\WellnessHub-API\\WellnessHubAPI\\WellnessHubAPI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\HopHop\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.8\\microsoft.aspnetcore.openapi.9.0.8.nupkg.sha512",
+    "C:\\Users\\HopHop\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512",
+    "C:\\Users\\HopHop\\.nuget\\packages\\microsoft.net.sdk.compilers.toolset\\9.0.304\\microsoft.net.sdk.compilers.toolset.9.0.304.nupkg.sha512"
+  ],
+  "logs": []
+}
