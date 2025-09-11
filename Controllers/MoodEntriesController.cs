@@ -86,7 +86,6 @@ namespace WellnessHubAPI.Controllers
             {
                 return NotFound();
             }
-
             _context.MoodEntries.Remove(moodEntry);
             await _context.SaveChangesAsync();
 
