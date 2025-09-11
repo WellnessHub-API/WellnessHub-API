@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WellnessHub-API", "WellnessHub-API.csproj", "{1BD23D8C-FAF6-4096-A191-B1BBD88C730B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1BD23D8C-FAF6-4096-A191-B1BBD88C730B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1BD23D8C-FAF6-4096-A191-B1BBD88C730B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1BD23D8C-FAF6-4096-A191-B1BBD88C730B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1BD23D8C-FAF6-4096-A191-B1BBD88C730B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
